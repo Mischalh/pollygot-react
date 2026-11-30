@@ -25,7 +25,6 @@ export default function App() {
     console.log(data)
 
     setTranslation(data.translation)
-    form.reset()
   }
   
   function handelStartOver() {
@@ -80,9 +79,10 @@ export default function App() {
 
           {!translation ?
               <button key="submit">Translate</button> :
-              
               <button key="button" onClick={handelStartOver}>Start Over</button>
           }
+
+
           
         </form>
       </main>
