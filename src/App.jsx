@@ -74,12 +74,13 @@ export default function App() {
           </section> :
           <>
           <h3>Your translation</h3>
-          <textarea className="input-el" disabled>{translation}</textarea>
+          <div className="output-el">{translation}</div>
           </>
           }
 
           {!translation ?
               <button key="submit">Translate</button> :
+              
               <button key="button" onClick={handelStartOver}>Start Over</button>
           }
           
